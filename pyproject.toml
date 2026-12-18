@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adversarial-perturbations-project"
+version = "0.1.0"
+description = "CIFAR-10 ResNet-18 evaluation with FGSM and PGD"
+requires-python = ">=3.11"
+dynamic = ["dependencies"]
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+
+[tool.setuptools.packages.find]
+include = ["adversarial_robustness*"]
+
+[project.scripts]
+robustness-project = "adversarial_robustness.cli:main"

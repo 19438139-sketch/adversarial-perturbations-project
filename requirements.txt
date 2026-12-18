@@ -1,0 +1,9 @@
+# Install a matching torch/torchvision pair using https://pytorch.org/get-started/locally/
+# The resolver selects the torchvision-compatible torch build.
+# After installation: python -m pip freeze > requirements-lock.txt
+torch>=2.6,<3
+torchvision>=0.21,<1
+numpy>=1.26,<3
+Pillow>=10.4,<13
+matplotlib>=3.8,<4
+pandas>=2.2,<4

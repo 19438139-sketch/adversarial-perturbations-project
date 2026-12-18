@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "seed": 42,
+  "attack_seed": 2026,
+  "device": "auto",
+  "deterministic": true,
+  "data": {
+    "root": "data",
+    "validation_per_class": 500,
+    "subset_per_class": 100,
+    "batch_size": 128,
+    "num_workers": 0
+  },
+  "model": {
+    "mean": [0.4914, 0.4822, 0.4465],
+    "std": [0.2470, 0.2435, 0.2616]
+  },
+  "training": {
+    "epochs": 100,
+    "batch_size": 128,
+    "learning_rate": 0.1,
+    "momentum": 0.9,
+    "weight_decay": 0.0005,
+    "augment": true,
+    "max_train_batches": null,
+    "max_validation_batches": null
+  },
+  "attacks": {
+    "epsilons": [0.0, 0.00784313725490196, 0.01568627450980392, 0.03137254901960784],
+    "pgd_iterations": 20,
+    "pgd_step_divisor": 4,
+    "pgd_random_starts": 5,
+    "save_examples_per_setting": 5,
+    "bound_tolerance": 0.000001
+  },
+  "sensitivity": {
+    "epsilon": 0.03137254901960784,
+    "iterations": [10, 20, 50],
+    "step_divisors": [4, 8],
+    "random_starts": 5
+  },
+  "output_root": "runs"
+}

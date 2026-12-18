@@ -1,0 +1,22 @@
+{
+  "extends": "default.json",
+  "training": {
+    "epochs": 2,
+    "max_train_batches": 5,
+    "max_validation_batches": 2
+  },
+  "data": {
+    "subset_per_class": 2,
+    "batch_size": 20
+  },
+  "attacks": {
+    "pgd_iterations": 5,
+    "pgd_random_starts": 1,
+    "save_examples_per_setting": 2
+  },
+  "sensitivity": {
+    "iterations": [2, 5],
+    "step_divisors": [4, 8],
+    "random_starts": 1
+  }
+}
